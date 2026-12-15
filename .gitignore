@@ -1,35 +1,10 @@
-# Flutter and Dart tools
 .dart_tool/
+.flutter-plugins*
 .packages
-.flutter-plugins
-.flutter-plugins-dependencies
-.pub-cache/
-/build/
-/coverage/
-*.log
-
-# Android Studio / IntelliJ
-*.iml
-.idea/
-
-# Android-generated files
-android/.gradle/
+build/
+.tooling/
 android/local.properties
-android/app/debug/
-android/app/profile/
-android/app/release/
-android/captures/
-
-# Local signing and Firebase configuration
-android/key.properties
 android/app/google-services.json
 ios/Runner/GoogleService-Info.plist
-*.jks
-*.keystore
-*.p12
-*.pem
-
-# Local environment files (commit a .env.example instead)
-.env
-.env.*
-!.env.example
+ios/Pods/
+lib/firebase_options.dart
